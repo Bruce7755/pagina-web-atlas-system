@@ -1,28 +1,18 @@
 import { motion } from "framer-motion";
-import { Smartphone, Globe, Bot, Gamepad2, Monitor, ArrowRight, Code2, Database, Rocket, Layout, Server, Cpu } from "lucide-react";
+import { Globe, Bot, Monitor, ArrowRight, Code2, Rocket, Layout, Server, Cpu, LineChart } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 const fullServices = [
   {
     icon: Globe,
-    title: "Desarrollo Web & Sistemas",
-    subtitle: "Plataformas web que escalan con tu negocio",
-    description: "Diseñamos y desarrollamos sitios web corporativos de alto impacto visual y sistemas de gestión (ERPs, CRMs) robustos. Nos enfocamos en un rendimiento ultra rápido y experiencias de usuario excepcionales.",
-    features: ["Aplicaciones Single Page (SPAs)", "Sistemas de Gestión Internos", "E-commerce de Alta Conversión", "Portales Corporativos"],
-    tech: ["React", "Node.js", "TypeScript", "PostgreSQL", "AWS"],
+    title: "Web & Apps Móviles",
+    subtitle: "Plataformas web y móviles que escalan con tu negocio",
+    description: "Diseñamos y desarrollamos sitios web corporativos, sistemas de gestión robustos y aplicaciones móviles nativas y multiplataforma. Nos enfocamos en un rendimiento ultra rápido y experiencias de usuario excepcionales.",
+    features: ["Aplicaciones Single Page (SPAs)", "Sistemas de Gestión Internos", "Apps Multiplataforma (iOS & Android)", "Portales Corporativos y E-commerce"],
+    tech: ["React", "React Native", "Node.js", "TypeScript", "AWS"],
     color: "from-blue-500/20 to-cyan-500/20",
     iconColor: "text-blue-500"
-  },
-  {
-    icon: Smartphone,
-    title: "Aplicaciones Móviles",
-    subtitle: "Lleva tu marca al bolsillo de tus clientes",
-    description: "Creamos aplicaciones móviles nativas y multiplataforma con interfaces intuitivas y un rendimiento fluido. Desde la concepción de la idea hasta el despliegue exitoso en App Store y Google Play.",
-    features: ["Apps Multiplataforma (iOS & Android)", "Apps Nativas", "Prototipado UI/UX", "Mantenimiento y Soporte"],
-    tech: ["React Native", "Flutter", "Swift", "Kotlin", "Firebase"],
-    color: "from-emerald-500/20 to-teal-500/20",
-    iconColor: "text-emerald-500"
   },
   {
     icon: Bot,
@@ -35,12 +25,12 @@ const fullServices = [
     iconColor: "text-purple-500"
   },
   {
-    icon: Gamepad2,
-    title: "Sector Entretenimiento & Juegos",
-    subtitle: "Experiencias interactivas inmersivas",
-    description: "Desarrollamos juegos digitales casuales y plataformas de gamificación corporativa para aumentar el engagement de tus usuarios y empleados.",
-    features: ["Juegos Web Multiplataforma", "Apps de Gamificación corporativa", "Advergaming", "Realidad Aumentada Básica"],
-    tech: ["Unity", "Phaser", "WebGL", "C#"],
+    icon: Server,
+    title: "DevOps",
+    subtitle: "Integración y entrega continua",
+    description: "Optimizamos el ciclo de vida del desarrollo de software mediante la automatización de procesos, desde la integración continua hasta el despliegue y monitoreo de las aplicaciones en producción.",
+    features: ["Pipelines CI/CD", "Infraestructura como Código (IaC)", "Contenedores y Orquestación", "Monitoreo y Alertas"],
+    tech: ["Docker", "Kubernetes", "Jenkins", "Terraform", "GitHub Actions"],
     color: "from-amber-500/20 to-orange-500/20",
     iconColor: "text-amber-500"
   },
@@ -53,6 +43,16 @@ const fullServices = [
     tech: ["Electron", "C++", ".NET", "Rust"],
     color: "from-slate-500/20 to-gray-500/20",
     iconColor: "text-slate-400"
+  },
+  {
+    icon: LineChart,
+    title: "Data Analytics",
+    subtitle: "Decisiones basadas en datos",
+    description: "Transformamos grandes volúmenes de datos en información valiosa y fácil de interpretar para apoyar la toma de decisiones estratégicas y descubrir nuevas oportunidades de negocio.",
+    features: ["Dashboards Interactivos", "Business Intelligence", "Análisis y Diagnóstico", "Almacenamiento de Datos"],
+    tech: ["Power BI", "Tableau", "SQL", "Apache Spark", "Snowflake"],
+    color: "from-emerald-500/20 to-teal-500/20",
+    iconColor: "text-emerald-500"
   }
 ];
 

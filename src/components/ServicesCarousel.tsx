@@ -1,19 +1,13 @@
 import { motion } from "framer-motion";
-import { Smartphone, Globe, Bot, Gamepad2, Monitor } from "lucide-react";
+import { Globe, Bot, Monitor, Server, LineChart } from "lucide-react";
 import { useRef, useState } from "react";
 
 const services = [
   {
-    icon: Smartphone,
-    title: "Apps Móviles",
-    short: "iPhone & Android",
-    description: "Desarrollamos aplicaciones rápidas y fáciles de usar para iPhone y Android que tus clientes amarán.",
-  },
-  {
     icon: Globe,
-    title: "Web & Sistemas",
-    short: "Sitios & ERPs",
-    description: "Creamos sitios web atractivos y sistemas internos que automatizan tus ventas y organización.",
+    title: "Web & Apps Móviles",
+    short: "Sitios, ERPs & Apps",
+    description: "Creamos sitios web, sistemas internos y aplicaciones móviles que escalan con tu negocio y encantan a tus usuarios.",
   },
   {
     icon: Bot,
@@ -22,16 +16,22 @@ const services = [
     description: "Ponemos el futuro en tus manos con asistentes inteligentes que responden 24/7 y aprenden de tus datos.",
   },
   {
-    icon: Gamepad2,
-    title: "Juegos Digitales",
-    short: "Multiplataforma",
-    description: "Desarrollamos experiencias interactivas y juegos profesionales para cualquier plataforma.",
+    icon: Server,
+    title: "DevOps",
+    short: "Integración Continua",
+    description: "Automatizamos el desarrollo y despliegue de tus aplicaciones para asegurar entregas rápidas y confiables.",
   },
   {
     icon: Monitor,
     title: "Software Desktop",
     short: "Máxima Potencia",
     description: "Software robusto y seguro que se instala directamente en tus computadoras para tareas de máxima potencia.",
+  },
+  {
+    icon: LineChart,
+    title: "Data Analytics",
+    short: "Decisiones Inteligentes",
+    description: "Transformamos tus datos en insights accionables para impulsar el crecimiento y la eficiencia de tu negocio.",
   },
 ];
 
